@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "mining_hold_assist",
+  "version": "1.0.0",
+  "name": "Mining Hold Assist",
+  "description": "Hold left click to repeat mining actions in the Pickaxe Minigame.",
+  "authors": [
+    "Mining Hold Assist contributors"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "org.accessibility.miningholdassist.MiningHoldAssistClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "mining_hold_assist.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "fabric-api": ">=0.116.6+1.21.1",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "pickaxeminigame": ">=2.1.5"
+  }
+}

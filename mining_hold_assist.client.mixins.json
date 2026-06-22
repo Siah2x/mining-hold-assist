@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "org.accessibility.miningholdassist.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MiningMinigameScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
